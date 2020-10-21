@@ -31,7 +31,7 @@ For this we will use the following steps to try to optimise these function:
 
 
 # 4. Metrics to assess the performance of the models
-- We will compute the loss of the model but also other "classification problems standard metrics": acccuracy, precision, recall and F1 score.
+- We will compute the loss of the model but also other binary classification problems standard metrics, namely: acccuracy, precision, recall and F1 score.
 - To visualise how well our models performed in the optimisation grid, we will plot heatmaps of averaged values.
 
 
