@@ -19,7 +19,7 @@ For this we will use the following steps to try to optimise these function:
 - Replacing -999 values corresponding to NAs by the mean of the column
 
 
-# 2. Cross validation datasets
+# 2. Cross validation datasets
 
 - We will generate seeds to create ten different train/test cross validations datasets from the train.csv file, with a CV ratio of 0.8 (resulting in a 200'000 data points training and 50'000 data points testing set). For all the subsequent optimisations, we will use these ten datasets iteratively to get an accurate value for the different metrics we will investigate. 
 
